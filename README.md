@@ -30,10 +30,10 @@ The app also supports **Light** and **Dark** themes for an enhanced user experie
 
 | Screen | Description |
 |:------:|:-------------|
-|🏠 **Home Screen** | Displays a list of saved notes with title and creation time. |
-|➕ **Add Note Screen** | Create a new note with title and content. |
-|📝 **Update Note Screen** | Edit an existing note’s title or content. |
-|📖 **Note Detail Screen** | View full details of a selected note. |
+| 🏠 **Home Screen** | Displays a list of saved notes with title and creation time. |
+| ➕ **Add Note Screen** | Create a new note with title and content. |
+| 📝 **Update Note Screen** | Edit an existing note’s title or content. |
+| 📖 **Note Detail Screen** | View full details of a selected note. |
 
 ---
 
