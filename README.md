@@ -55,8 +55,8 @@ The app also supports **Light** and **Dark** themes for an enhanced user experie
 
 1. **Clone this repository:**
    ```bash
-   git clone https://github.com/Kalana-S/Notes-App-Flutter.git
-   cd Notes-App-Flutter
+   git clone https://github.com/Kalana-S/Notes-App.git
+   cd Notes-App
 
 2. **Get all dependencies:**
    ```bash
