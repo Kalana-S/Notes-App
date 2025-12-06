@@ -1,6 +1,6 @@
 # 📝 Notes App (Flutter)
 
-**Notes-App** is a simple and elegant cross-platform application built using **Flutter**.  
+Notes-App is a simple and elegant cross-platform application built using **Flutter**.  
 It allows users to create, view, update, and delete personal notes — all stored locally using **SQLite (sqflite)**.  
 The app also supports **Light** and **Dark** themes for an enhanced user experience.
 
