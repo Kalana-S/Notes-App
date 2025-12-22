@@ -30,15 +30,21 @@ class _HomeScreenState extends State<HomeScreen> {
     });
   }
 
-  Future<void> _deleteNote(int id) async {
-    await DatabaseHelper.instance.deleteNote(id);
-    _loadNotes();
+  Future<void> _addNewNote() async {
+    final result = await Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => AddNoteScreen()),
+    );
+
+    if (result == true) {
+      _loadNotes();
+    }
   }
 
   Future<void> _updateNote(Note note) async {
     final updatedNote = await Navigator.push<Note>(
       context,
-      MaterialPageRoute(builder: (context) => UpdateNoteScreen(note: note)),
+      MaterialPageRoute(builder: (_) => UpdateNoteScreen(note: note)),
     );
 
     if (updatedNote != null) {
@@ -47,23 +53,47 @@ class _HomeScreenState extends State<HomeScreen> {
     }
   }
 
-  Future<void> _addNewNote() async {
-    final newNote = await Navigator.push<Note>(
-      context,
-      MaterialPageRoute(builder: (context) => const AddNoteScreen()),
+  Future<void> _deleteNote(Note note) async {
+    final confirm = await showDialog<bool>(
+      context: context,
+      builder: (_) => AlertDialog(
+        title: const Text("Delete Note"),
+        content: const Text(
+          "Are you sure you want to delete this note permanently?",
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: const Text("Cancel"),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: const Text("Delete", style: TextStyle(color: Colors.red)),
+          ),
+        ],
+      ),
     );
 
-    if (newNote != null) {
-      await DatabaseHelper.instance.insertNote(newNote);
+    if (confirm == true) {
+      await DatabaseHelper.instance.deleteNote(note.id!);
       _loadNotes();
     }
+  }
+
+  void _openNoteDetail(Note note) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => NoteDetailScreen(note: note)),
+    ).then((value) {
+      _loadNotes();
+    });
   }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('My Notes'),
+        title: const Text("Smart Notes"),
         centerTitle: true,
         actions: [
           IconButton(
@@ -73,7 +103,7 @@ class _HomeScreenState extends State<HomeScreen> {
         ],
       ),
       body: notes.isEmpty
-          ? const Center(child: Text('No notes yet'))
+          ? const Center(child: Text("No notes yet"))
           : ListView.builder(
               itemCount: notes.length,
               itemBuilder: (context, index) {
@@ -86,17 +116,11 @@ class _HomeScreenState extends State<HomeScreen> {
                   child: ListTile(
                     title: Text(note.title),
                     subtitle: Text(
-                      note.createdTime,
-                      style: const TextStyle(color: Colors.grey, fontSize: 12),
+                      "${note.category} • ${note.content}",
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
                     ),
-                    onTap: () {
-                      Navigator.push(
-                        context,
-                        MaterialPageRoute(
-                          builder: (context) => NoteDetailScreen(note: note),
-                        ),
-                      );
-                    },
+                    onTap: () => _openNoteDetail(note),
                     trailing: Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
@@ -106,36 +130,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         ),
                         IconButton(
                           icon: const Icon(Icons.delete, color: Colors.red),
-                          onPressed: () async {
-                            final confirm = await showDialog<bool>(
-                              context: context,
-                              builder: (context) => AlertDialog(
-                                title: const Text('Delete Note'),
-                                content: const Text(
-                                  'Are you sure you want to delete this note?',
-                                ),
-                                actions: [
-                                  TextButton(
-                                    onPressed: () =>
-                                        Navigator.pop(context, false),
-                                    child: const Text('Cancel'),
-                                  ),
-                                  TextButton(
-                                    onPressed: () =>
-                                        Navigator.pop(context, true),
-                                    child: const Text(
-                                      'Delete',
-                                      style: TextStyle(color: Colors.red),
-                                    ),
-                                  ),
-                                ],
-                              ),
-                            );
-
-                            if (confirm == true) {
-                              await _deleteNote(note.id!);
-                            }
-                          },
+                          onPressed: () => _deleteNote(note),
                         ),
                       ],
                     ),

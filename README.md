@@ -1,23 +1,24 @@
-# 📝 Notes App (Flutter)
+# 📝 Smart Notes App (Flutter)
 
-Notes-App is a simple and elegant cross-platform application built using **Flutter**.  
-It allows users to create, view, update, and delete personal notes — all stored locally using **SQLite (sqflite)**.  
-The app also supports **Light** and **Dark** themes for an enhanced user experience.
+Smart Notes is an enhanced cross-platform note-taking application built using **Flutter**, featuring an **offline Machine Learning–powered Auto Categorization system**.<br>
+Users can create, view, update, and delete notes — all stored locally using **SQLite (sqflite)**.<br>
+The app also supports **Light / Dark themes** and an integrated **on-device ML prediction** engine for real-time category suggestions.
 
 ---
 
-## 🚀 Features
+## 🚀 Features (Core Features)
 
-- **Create, Read, Update, and Delete (CRUD) Notes**
-  - Add new notes with titles and content.
-  - Edit existing notes.
-  - Delete unwanted notes instantly.
+- **Full CRUD Support**
+  - Create notes with title and content.
+  - Update and edit existing notes.
+  - Delete notes with confirmation prompts.
+  - View detailed note information
 
-- **Local Database (Offline Support)**
+- **Local Offline Database**
   - Uses **sqflite** for local data storage.
-  - Works fully **offline**, no internet required.
+  - App works fully offline including ML category prediction.
 
-- **Beautiful UI/UX**
+- **Modern Material Design**
   - Simple, responsive, and intuitive Material Design interface.
   - Smooth navigation between screens.
 
@@ -26,28 +27,70 @@ The app also supports **Light** and **Dark** themes for an enhanced user experie
 
 ---
 
+## 🤖 Machine Learning: Offline Auto Categorization
+
+The app includes an **AI-powered category prediction system** that automatically detects the most suitable category for a note based on its **title** and **content**.
+
+### How the offline ML works
+
+- A TensorFlowLite model was exported to a lightweight JSON-based format.
+- Tokenization uses a locally stored vocabulary (`vocab.json`)
+- The model is loaded once at app startup and kept in memory
+- Prediction is done entirely in Dart (no API calls)
+
+### Supported Categories
+
+- Finance
+- Ideas
+- Personal
+- Study
+- Work
+
+### UI Behavior
+
+- When typing a new note, the app displays:
+  - Auto predicted category
+  - Optionally, user can manually override using dropdown
+
+- In Update Note screen:
+  - Auto category updates live
+  - Dropdown tracks prediction unless manually changed
+
+---
+
 ## 📱 Screens
 
 | Screen | Description |
 |:------:|:-------------|
-| 🏠 **Home Screen** | Displays a list of saved notes with title and creation time. |
-| ➕ **Add Note Screen** | Create a new note with title and content. |
-| 📝 **Update Note Screen** | Edit an existing note’s title or content. |
-| 📖 **Note Detail Screen** | View full details of a selected note. |
+| 🏠 **Home Screen** | Shows all saved notes with category and preview. |
+| ➕ **Add Note Screen** | Create notes + offline ML Auto Category. |
+| 📝 **Update Note Screen** | Edit notes with live category re-prediction. |
+| 📖 **Note Detail Screen** | View note content + edit button. |
 
 ---
 
 ## 🛠️ Technologies Used
 
-### **Frontend & Backend**
-- **Flutter (Dart)** – Cross-platform framework for UI and logic
-- **sqflite** – SQLite plugin for local database storage
-- **path** – For database file management
-- **sqflite_common_ffi** – For running database on desktop platforms (Windows, macOS, Linux)
+### App
 
-### **Development Tools**
-- **Visual Studio Code** / **Android Studio**
-- **Flutter SDK**
+- Flutter (Dart)
+
+### Database
+
+- sqflite
+
+### Machine Learning
+
+- Offline text classification nural network model (TensorFlowLite)
+- Local vocabulary / tokenizer
+- Dart-based inference logic (no cloud, no API)
+
+### Tools
+
+- Android Studio
+- VS Code
+- Google Colab
+- Flutter SDK
 
 ---
 
@@ -76,18 +119,30 @@ The app also supports **Light** and **Dark** themes for an enhanced user experie
 
 1. Tap the **Add (+)** button to create a new note.
 2. Enter your note title and content, then save.
-3. Tap on a note card to view full details.
-4. Use the **Edit** (✏️) and **Delete** (🗑️) buttons to manage notes.
-5. Switch between **Light** and **Dark** modes from the app theme settings.
+3. The app shows **Auto Category** (offline ML)
+4. Optionally override category from dropdown
+5. Use the **Edit** (✏️) and **Delete** (🗑️) buttons to manage notes.
+6. Switch between **Light** and **Dark** modes from the app theme settings.
 
 ---
 
-## 🧠 Future Improvements
+## 📸 Screenshots
 
-- Add search functionality.
-- Add note categories or tags.
-- Add cloud sync (Firebase / Supabase).
-- Add reminders and notifications.
+### Home Screen
+
+![image](./img/home_screen_light.png) ![image](./img/home_screen_dark.png)
+
+### Add Note Screen (with ML Auto Category)
+
+![image](./img/add_note_screen_light.png) ![image](./img/add_note_screen_dark.png)
+
+### Update Note Screen (with ML Auto Category)
+
+![image](./img/update_note_screen_light.png) ![image](./img/update_note_screen_dark.png)
+
+### Note Detail Screen
+
+![image](./img/note_detail_screen_light.png) ![image](./img/note_detail_screen_dark.png)
 
 ---
 
@@ -104,4 +159,3 @@ This project is open-source and available under the **MIT License**.
 ---
 
 💡 *Developed with passion using Flutter, Dart!*
-

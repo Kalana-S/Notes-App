@@ -1,0 +1,1030 @@
+﻿text,label
+Finish Q4 sales deck before 5pm or I'm dead,Work
+Call with legal about the new contract terms,Work
+Review PR #442 - authentication refactor,Work
+Send standup summary to the team channel,Work
+Update Jira - move BUG-1293 to In Review,Work
+Prepare questions for client demo tomorrow,Work
+Fix the broken build in main,Work
+Email Sarah about budget approval,Work
+Deploy v2.8.1 to staging after tests pass,Work
+Write release notes for the new feature,Work
+1:1 with manager at 2pm - don't forget,Work
+Block 3-5pm for deep work no meetings,Work
+Push hotfix for payment gateway timeout,Work
+Update Confluence with new API docs,Work
+Pair with Alex on the caching issue,Work
+Send calendar invite for sprint retro,Work
+Review Figma designs from product team,Work
+Close old tickets from last sprint,Work
+Add logging to the user deletion endpoint,Work
+Run load tests before Friday release,Work
+Update Slack status to focusing,Work
+Reply to client about timeline delay,Work
+Prepare slide deck for all-hands,Work
+Fix mobile overflow bug on dashboard,Work
+Write unit tests for notification service,Work
+Email HR about missing December payslip,Work
+Set up monitoring alerts for prod,Work
+Document the new onboarding flow,Work
+Review John's code for the search API,Work
+Send meeting notes from planning,Work
+Update roadmap in Notion,Work
+Fix CORS issue reported by frontend,Work
+Prepare questions for candidate interview,Work
+Run security scan on dependencies,Work
+Update changelog before release,Work
+Email marketing about feature launch,Work
+Fix broken link in customer email,Work
+Add error handling to file upload,Work
+Review analytics dashboard numbers,Work
+Set up new repo permissions,Work
+Finish the quarterly OKR report,Work
+Call vendor about delayed shipment,Work
+Update project timeline in Asana,Work
+Send invoices to accounting,Work
+Prepare budget request for Q2,Work
+Fix pagination bug on reports page,Work
+Write post-mortem for yesterday's outage,Work
+Update README with new setup steps,Work
+Run database migration in staging,Work
+Email team about new process,Work
+Fix styling on dark mode toggle,Work
+Prepare presentation for board meeting,Work
+Review contract with new freelancer,Work
+Send feedback on design mockups,Work
+Update status report for stakeholders,Work
+Fix memory leak in background worker,Work
+Add rate limiting to public API,Work
+Prepare demo script for sales team,Work
+Close resolved support tickets,Work
+Update dependencies to latest versions,Work
+Email client about scope change,Work
+Run end-to-end tests locally,Work
+Fix typo in customer-facing email,Work
+Prepare questions for retro,Work
+Update team wiki with new guidelines,Work
+Send reminder about code freeze,Work
+Review pull requests before merge,Work
+Fix broken link in documentation,Work
+Email ops about server upgrade,Work
+Prepare slide for tech talk,Work
+Update monitoring dashboards,Work
+Send summary of sprint achievements,Work
+Fix race condition in checkout flow,Work
+Add feature flags for new UI,Work
+Email recruiter about candidate,Work
+Prepare OKRs for next quarter,Work
+Run performance audit on homepage,Work
+Update error messages to be clearer,Work
+Send agenda for tomorrow's sync,Work
+Fix broken redirect after login,Work
+Add validation to form inputs,Work
+Email team about new hire,Work
+Prepare data for monthly report,Work
+Update CI pipeline config,Work
+Send feedback to product team,Work
+Fix mobile keyboard overlap issue,Work
+Add logging for failed logins,Work
+Review security audit findings,Work
+Update user guide with screenshots,Work
+Send reminder for timesheets,Work
+Fix timezone bug in scheduling,Work
+Prepare demo for new feature,Work
+Email support about common issues,Work
+Update package.json versions,Work
+Run accessibility audit,Work
+Send meeting recording link,Work
+Fix broken image uploads,Work
+Add retry logic to API calls,Work
+Email finance about expense report,Work
+Prepare questions for user interviews,Work
+Update deployment checklist,Work
+Send summary to leadership,Work
+Fix caching issue on profile page,Work
+Add dark mode support,Work
+Email team about office closure,Work
+Prepare slide deck for conference,Work
+Update error tracking filters,Work
+Send feedback on marketing copy,Work
+Fix slow query in dashboard,Work
+Add confirmation modal for delete,Work
+Email client success story,Work
+Prepare quarterly planning doc,Work
+Update team calendar,Work
+Send reminder about security training,Work
+Fix broken webhook delivery,Work
+Add analytics events,Work
+Email ops about disk space,Work
+Prepare release announcement,Work
+Update internal tools docs,Work
+Send thank you to top contributor,Work
+Fix infinite scroll bug,Work
+Add loading states everywhere,Work
+Email legal about trademark,Work
+Prepare budget for next year,Work
+Update onboarding checklist,Work
+Send survey to recent users,Work
+Fix payment processing error,Work
+Add support for multiple languages,Work
+Email team about holiday party,Work
+Prepare post-launch review,Work
+Update contributor guidelines,Work
+Send reminder about PTO requests,Work
+Fix email delivery issues,Work
+Add export to CSV feature,Work
+Email marketing about new campaign,Work
+Prepare competitor analysis,Work
+Update health check endpoints,Work
+Send feedback to design team,Work
+Fix session timeout bug,Work
+Add two-factor auth option,Work
+Email HR about benefits,Work
+Prepare roadmap presentation,Work
+Update API rate limits,Work
+Send reminder for code reviews,Work
+Fix broken search functionality,Work
+Add keyboard shortcuts,Work
+Email support about spike in tickets,Work
+Prepare user persona docs,Work
+Update privacy policy link,Work
+Send team building activity ideas,Work
+Fix duplicate notifications,Work
+Add offline support,Work
+Email finance about invoices,Work
+Prepare growth metrics report,Work
+Update error boundaries,Work
+Send reminder about standup time change,Work
+Fix mobile navigation bug,Work
+Add file size limits,Work
+Email client about new features,Work
+Prepare customer case study,Work
+Update deployment scripts,Work
+Send kudos to the team,Work
+Fix timezone display in events,Work
+Add password strength meter,Work
+Email ops about backup schedule,Work
+Prepare technical debt backlog,Work
+Update contribution guidelines,Work
+Send reminder about security scan,Work
+Fix broken RSS feed,Work
+Add print styles,Work
+Email marketing about blog post,Work
+Prepare user feedback summary,Work
+Update monitoring thresholds,Work
+Send team survey results,Work
+Fix copy-paste bug in editor,Work
+Add undo/redo functionality,Work
+Email legal about GDPR,Work
+Prepare migration plan,Work
+Update team directory,Work
+Send reminder about password change,Work
+Fix slow loading on mobile,Work
+Add image optimization,Work
+Email client about maintenance window,Work
+Prepare post-mortem template,Work
+Update license files,Work
+Send thank you notes,Work
+Fix broken links in footer,Work
+Add social sharing buttons,Work
+Email team about new tools,Work
+Prepare accessibility report,Work
+Update favicon,Work
+Send reminder about time tracking,Work
+Fix form submission errors,Work
+Add progress indicators,Work
+Email support about new workflow,Work
+Prepare Q1 goals,Work
+Update robots.txt,Work
+Send team updates,Work
+Finish the Q4 sales presentation slides before EOD,Work
+Call with marketing team at 3pm about rebranding,Work
+Review John's pull request on the auth service,Work
+Send meeting notes from yesterday's sprint planning,Work
+Update Jira tickets for the payment gateway bug,Work
+Prepare agenda for tomorrow's standup,Work
+Fix the CSS overflow issue on mobile dashboard,Work
+Email HR about missing payslip,Work
+Deploy hotfix to production after QA sign-off,Work
+Write unit tests for the new notification endpoint,Work
+Email client about late invoice payment,Work
+Prepare slides for client demo on Thursday,Work
+Fix broken build in CI/CD pipeline,Work
+Write documentation for the new API,Work
+1:1 with manager at 11am,Work
+Block calendar for deep work 2-4pm,Work
+Reply to Sarah about budget approval,Work
+Update Confluence page with new designs,Work
+Pair programming session with Alex at 3,Work
+Push feature branch to staging,Work
+Finish chapter 7 of Operating Systems,Study
+Complete 50 LeetCode problems this week,Study
+Revise notes on dynamic programming,Study
+Watch CS50 lecture 8,Study
+Do 2022 exam paper for Algorithms,Study
+Practice German on Duolingo 30 mins,Study
+Finish Coursera ML assignment 4,Study
+Read 40 pages of Introduction to Algorithms,Study
+Review Python decorators and generators,Study
+Complete HackerRank SQL challenges,Study
+Revise computer networks - OSI model,Study
+Watch 3Blue1Brown linear algebra series,Study
+Finish Anki deck for biochemistry,Study
+Practice speaking French with tandem partner,Study
+Read research paper on GPT-4,Study
+Complete React hooks tutorial,Study
+Revise probability distributions,Study
+Finish SICP section 3.2,Study
+Practice piano scales and arpeggios,Study
+Read Clean Code chapter 5,Study
+Complete TensorFlow CNN tutorial,Study
+Revise calculus - partial derivatives,Study
+Watch MIT 6.034 lecture on search,Study
+Do 20 push-ups and 20 sit-ups,Study
+Read 30 pages of Gödel Escher Bach,Study
+Practice typing speed test,Study
+Finish Udacity deep learning nanodegree project,Study
+Revise database normalization forms,Study
+Complete 10 Codewars kata,Study
+Watch Stanford CS231n lecture 5,Study
+Read paper on attention mechanisms,Study
+Practice Japanese hiragana writing,Study
+Finish edX microeconomics course,Study
+Revise discrete math proofs,Study
+Complete Kaggle Titanic competition,Study
+Watch freeCodeCamp JavaScript algorithms,Study
+Read Sapiens chapter 12,Study
+Practice meditation 15 mins,Study
+Finish Duolingo Spanish tree,Study
+Revise operating systems - scheduling,Study
+Complete fast.ai lesson 3,Study
+Read Effective TypeScript book,Study
+Practice public speaking - record myself,Study
+Finish reading Atomic Habits,Study
+Revise computer architecture - pipelining,Study
+Complete 5 problems on Project Euler,Study
+Watch Numberphile videos on game theory,Study
+Read 1984 for literature class,Study
+Practice guitar chords 20 mins,Study
+Finish Khan Academy calculus,Study
+Revise data structures - heaps,Study
+Complete coding challenge for internship,Study
+Read Designing Data-Intensive Applications ch1,Study
+Practice mindfulness 10 mins,Study
+Finish Harvard CS50 problem set 6,Study
+Revise thermodynamics laws,Study
+Complete 30-day yoga challenge day 12,Study
+Read The Pragmatic Programmer,Study
+Practice chess openings,Study
+Finish reading Educated memoir,Study
+Revise linear algebra - eigenvalues,Study
+Complete AlgoExpert medium questions,Study
+Watch TED talks on productivity,Study
+Read psychology paper on habits,Study
+Practice drawing 30 mins,Study
+Finish Coursera Google IT support course,Study
+Revise organic chemistry reactions,Study
+Complete daily Anki reviews,Study
+Read Meditations by Marcus Aurelius,Study
+Practice speed reading techniques,Study
+Finish Brilliant.org probability course,Study
+Revise graph theory algorithms,Study
+Complete coding interview prep sheet,Study
+Watch Crash Course philosophy,Study
+Read The Alchemist,Study
+Practice breathing exercises,Study
+Finish reading Deep Work,Study
+Revise statistics - hypothesis testing,Study
+Complete 100 push-ups challenge,Study
+Read Thinking Fast and Slow ch3,Study
+Practice Italian pronunciation,Study
+Finish MIT OCW 6.006 problem set,Study
+Revise computer vision basics,Study
+Complete daily journaling,Study
+Read How to Win Friends book,Study
+Practice gratitude list,Study
+Finish reading Sapiens,Study
+Revise quantum mechanics intro,Study
+Complete daily stretching routine,Study
+Read The Power of Habit,Study
+Practice mindfulness meditation,Study
+Finish reading Man's Search for Meaning,Study
+Revise cryptography basics,Study
+Complete daily Duolingo streak,Study
+Read 12 Rules for Life,Study
+Practice cold showers,Study
+Finish reading The Subtle Art,Study
+Revise machine learning math,Study
+Complete morning routine,Study
+Read Four Thousand Weeks,Study
+Practice intermittent fasting,Study
+Finish reading Educated,Study
+Revise distributed systems,Study
+Complete daily reading goal,Study
+Read Indistractable,Study
+Practice no phone in bedroom,Study
+Finish reading Essentialism,Study
+Revise system design concepts,Study
+Complete daily exercise,Study
+Read Digital Minimalism,Study
+Practice waking up at 5am,Study
+Finish reading Atomic Habits again,Study
+Revise concurrency,Study
+Complete daily meditation,Study
+Read The Psychology of Money,Study
+Practice gratitude journaling,Study
+Finish reading Can't Hurt Me,Study
+Revise networking protocols,Study
+Complete daily writing,Study
+Read Project Hail Mary,Study
+Practice better posture,Study
+Finish reading Dune,Study
+Revise compiler design,Study
+Complete daily learning goal,Study
+Read The Comfort Book,Study
+Practice kindness daily,Study
+Finish reading Project Hail Mary,Study
+Revise formal languages,Study
+Complete daily reflection,Study
+Read Braiding Sweetgrass,Study
+Practice deep breathing,Study
+Finish reading Klara and the Sun,Study
+Revise computability theory,Study
+Complete daily gratitude,Study
+Read The Midnight Library,Study
+Practice digital detox,Study
+Finish reading The Body Keeps the Score,Study
+Revise automata theory,Study
+Complete daily movement,Study
+Read Cloud Cuckoo Land,Study
+Practice better sleep hygiene,Study
+Finish reading Project Hail Mary again,Study
+Revise complexity theory,Study
+Complete daily mindfulness,Study
+Read Beautiful World Where Are You,Study
+Practice no complaining,Study
+Finish reading Hamnet,Study
+Revise advanced algorithms,Study
+Complete daily journaling,Study
+Read The Lincoln Highway,Study
+Practice forgiveness,Study
+Finish reading Klara and the Sun again,Study
+Revise parallel computing,Study
+Complete daily reading,Study
+Read Crossroads,Study
+Practice presence,Study
+Read chapter 5 and 6 of Operating Systems book,Study
+Finish 50 LeetCode medium problems before Friday,Study
+Revise machine learning notes on backpropagation,Study
+Watch lecture 12 recording - distributed systems,Study
+Do past year papers for Data Structures exam,Study
+Memorize 20 Spanish vocab words tonight,Study
+Complete Coursera assignment on neural networks,Study
+Review Python pandas cheat sheet,Study
+Practice mock interview questions for FAANG,Study
+Read 30 pages of Clean Code,Study
+Solve 3 medium SQL questions on HackerRank,Study
+Finish MIT 6.006 problem set 3,Study
+Watch Andrew Ng week 4 videos,Study
+Review notes on deadlock prevention,Study
+Practice speaking German 20 mins Duolingo,Study
+Read research paper on transformers,Study
+Complete Udemy section on React hooks,Study
+Prepare cheat sheet for algorithms exam,Study
+Revise probability and statistics formulas,Study
+Finish reading Atomic Habits,Study
+Revise sorting algorithms before tomorrow's quiz,Study
+Finish problem set 4 for MIT 6.006,Study
+Watch lecture recording on process scheduling,Study
+Complete 20 Anki cards for anatomy,Study
+Read 25 pages of Computer Networks Tanenbaum,Study
+Practice 10 medium SQL problems on LeetCode,Study
+Finish Coursera week 3 videos + quiz,Study
+Revise recursion and backtracking concepts,Study
+Do past year paper for Compiler Design,Study
+Complete fast.ai practical deep learning lesson 4,Study
+Read research paper on BERT architecture,Study
+Practice French conjugations 20 mins,Study
+Finish Udemy section on Docker & Kubernetes,Study
+Revise operating systems deadlocks chapter,Study
+Complete Kaggle house prices competition notebook,Study
+Watch Stanford CS231n lecture on CNNs,Study
+Read 30 pages of The Algorithm Design Manual,Study
+Practice speaking Spanish with language partner,Study
+Finish Harvard CS50 problem set 7,Study
+Revise graph traversal BFS DFS,Study
+Complete daily Anki reviews (200 cards),Study
+Read SICP chapter 2.2 hierarchical data,Study
+Practice piano Hanon exercises 15 mins,Study
+Watch 3Blue1Brown calculus series,Study
+Finish reading “You Look Like a Thing and I Love You”,Study
+Buy groceries: milk eggs bread chicken veggies,Personal
+Call mom it's been 2 weeks,Personal
+Take dog to vet for shots,Personal
+Do laundry before I run out of socks,Personal
+Book flight home for Christmas,Personal
+Water plants they're looking sad,Personal
+Clean bathroom it's disgusting,Personal
+Pick up dry cleaning,Personal
+Gym at 7 don't skip again,Personal
+Call dentist for cleaning,Personal
+Buy birthday gift for Sarah,Personal
+Meal prep for the week,Personal
+Take out trash + recycling,Personal
+Buy new shoes mine have holes,Personal
+Plan weekend getaway,Personal
+Call grandma she called yesterday,Personal
+Buy candles for power outage,Personal
+Date night with Alex 7pm,Personal
+Therapy appointment at 3pm,Personal
+Meditate 10 mins morning,Personal
+Buy mom flowers just because,Personal
+Deep clean kitchen,Personal
+Buy new bedsheets,Personal
+Yoga class 6:30pm,Personal
+Call dad back,Personal
+Buy gift for nephew's birthday,Personal
+Clean out fridge,Personal
+Book movie tickets Saturday,Personal
+Cancel gym membership finally,Personal
+Walk 10k steps today,Personal
+Drink 3L water,Personal
+Buy winter jacket,Personal
+Call friend I ghosted,Personal
+Buy plants for apartment,Personal
+Fix leaky faucet,Personal
+Donate old clothes,Personal
+Buy thank you cards,Personal
+Take car for oil change,Personal
+Buy new phone charger,Personal
+Call insurance about claim,Personal
+Buy Christmas presents early,Personal
+Clean windows,Personal
+Buy air fresheners,Personal
+Take recycling out,Personal
+Buy new pillow,Personal
+Call plumber for shower,Personal
+Buy groceries for party,Personal
+Take dog for grooming,Personal
+Buy new toothbrush,Personal
+Call about package delivery,Personal
+Buy birthday cake,Personal
+Clean out closet,Personal
+Buy new laptop sleeve,Personal
+Take parents to dinner,Personal
+Buy new headphones,Personal
+Call about dentist bill,Personal
+Buy housewarming gift,Personal
+Clean oven,Personal
+Buy new kitchen towels,Personal
+Take books to donation,Personal
+Buy new water bottle,Personal
+Call about internet bill,Personal
+Buy anniversary gift,Personal
+Clean garage,Personal
+Buy new desk chair,Personal
+Take vacation days,Personal
+Buy new backpack,Personal
+Call about car insurance,Personal
+Buy wedding gift,Personal
+Clean refrigerator coils,Personal
+Buy new coffee maker,Personal
+Take suit to tailor,Personal
+Buy new glasses,Personal
+Call about medical bill,Personal
+Buy baby shower gift,Personal
+Clean air vents,Personal
+Buy new rug,Personal
+Take bike for tune-up,Personal
+Buy new wallet,Personal
+Call credit card company,Personal
+Buy graduation gift,Personal
+Clean gutters,Personal
+Buy new lamp,Personal
+Take cat to vet,Personal
+Buy new watch battery,Personal
+Call about parking ticket,Personal
+Buy retirement gift,Personal
+Clean patio furniture,Personal
+Buy new curtains,Personal
+Take shoes to cobbler,Personal
+Buy new belt,Personal
+Call about property taxes,Personal
+Buy farewell gift,Personal
+Clean baseboards,Personal
+Buy new bookshelf,Personal
+Take furniture to repair,Personal
+Buy new umbrella,Personal
+Call about jury duty,Personal
+Buy sympathy card,Personal
+Clean chandelier,Personal
+Buy new picture frames,Personal
+Take jewelry to clean,Personal
+Buy new sunglasses,Personal
+Call about speeding ticket,Personal
+Buy get well soon card,Personal
+Clean light fixtures,Personal
+Buy new throw pillows,Personal
+Take watch for battery,Personal
+Buy new bath mat,Personal
+Call about noise complaint,Personal
+Buy congratulations card,Personal
+Clean ceiling fans,Personal
+Buy new shower curtain,Personal
+Take clothes to tailor,Personal
+Buy new soap dispenser,Personal
+Call about lost package,Personal
+Buy thank you gift,Personal
+Clean window tracks,Personal
+Buy new towels,Personal
+Take ring to jeweler,Personal
+Buy new trash can,Personal
+Call about missing mail,Personal
+Buy house plants,Personal
+Clean behind fridge,Personal
+Buy new laundry basket,Personal
+Take bags to donation center,Personal
+Buy new cutting board,Personal
+Call about water bill,Personal
+Buy milk eggs bread and chicken for the week,Personal
+Call mom it's her birthday tomorrow!!!,Personal
+Take Rocky to vet at 4pm for vaccination,Personal
+Laundry + iron shirts for next week,Personal
+Book flight tickets for Christmas home,Personal
+Water the plants they're dying again,Personal
+Clean bathroom and kitchen before weekend,Personal
+Pick up dry cleaning after work,Personal
+Gym at 7am don't skip again,Personal
+Call dentist to reschedule appointment,Personal
+Call dad back he called twice,Personal
+Buy gift for Anna’s baby shower,Personal
+Deep clean fridge it's gross,Personal
+Book movie tickets for Saturday night,Personal
+Finally cancel that gym membership,Personal
+Yoga class at 6:30pm,Personal
+Meal prep for the week (chicken rice broccoli),Personal
+Take out trash + recycling,Personal
+Buy new running shoes mine are dead,Personal
+Plan weekend trip with friends,Personal
+Buy dad birthday gift (he wants socks again),Personal
+Call dentist to reschedule cleaning,Personal
+Take Rocky for a long walk he’s been crazy,Personal
+Finally cancel that stupid Loot Crate subscription,Personal
+Book Airbnb for New Year trip with friends,Personal
+Deep clean the bathroom ugh,Personal
+Buy new winter boots before snow hits,Personal
+Pick up prescription from pharmacy,Personal
+Call mom back she left a voicemail,Personal
+Buy groceries for the week (running out of everything),Personal
+Water the plants I keep forgetting,Personal
+Take out recycling + compost,Personal
+Book haircut for Friday,Personal
+Meal prep lunches (chicken + rice again),Personal
+Buy candles and matches power keeps flickering,Personal
+Call landlord about the noisy neighbors,Personal
+Buy new phone case dropped mine again,Personal
+Take car to get washed it’s disgusting,Personal
+Gym at 6:30am don’t snooze,Personal
+Buy anniversary card for parents,Personal
+Clean out fridge before it grows science experiments,Personal
+Book vet appointment for cat’s teeth cleaning,Personal
+Buy new kitchen sponge mine is gross,Personal
+Call grandma it’s Sunday,Personal
+Take old clothes to Goodwill,Personal
+Buy light bulbs half the apartment is dark,Personal
+Schedule eye exam been putting it off,Personal
+Buy new bedsheets the old ones have holes,Personal
+Take dog to groomer he smells,Personal
+Buy thank-you cards for Christmas gifts,Personal
+Clean oven I burned pizza again,Personal
+Book flight for sister’s wedding,Personal
+Buy new umbrella lost mine,Personal
+Call about noise complaint downstairs,Personal
+Take books back to library overdue,Personal
+Buy new coffee filters,Personal
+Schedule dentist for filling,Personal
+Buy birthday cake for roommate,Personal
+Clean microwave exploding food again,Personal
+Take winter coat to dry cleaner,Personal
+Buy new toothbrush head,Personal
+Call insurance about claim status,Personal
+Book massage my back is killing me,Personal
+Buy new pillow neck hurts every morning,Personal
+Take packages to UPS,Personal
+Buy wrapping paper for gifts,Personal
+Clean bathroom fan it’s dusty,Personal
+Call plumber sink is slow again,Personal
+Buy new shower curtain liner,Personal
+Take shoes to get resoled,Personal
+Buy new yoga mat mine smells,Personal
+Schedule therapy session,Personal
+Buy housewarming gift for Mike,Personal
+App idea: mood-based playlist generator,Ideas
+Journal app but voice-only transcription,Ideas
+Smart grocery list that knows store layout,Ideas
+AR furniture try-before-you-buy,Ideas
+Habit tracker with real money stakes,Ideas
+Book quotes social network,Ideas
+App that forces you to stand when in flow,Ideas
+Actually affordable AI therapist,Ideas
+Decentralized Uber on blockchain,Ideas
+Weather app with haiku forecasts,Ideas
+Receipt scanner + auto expense tracker,Ideas
+Voice journal with emotion detection,Ideas
+Neighborhood app that's actually useful,Ideas
+Plant care with AR watering reminders,Ideas
+Anonymous workplace compliments,Ideas
+Dream journal + AI interpretation,Ideas
+Todo list as RPG quest log,Ideas
+Cute minimalist budgeting app,Ideas
+Social media where posts die in 24h,Ideas
+Daily 5-min drawing lessons,Ideas
+Password manager but faceid only,Ideas
+App that shames you for doomscrolling,Ideas
+Digital minimalism coach,Ideas
+AI that writes perfect OOO replies,Ideas
+Shared grocery list with bill split,Ideas
+App that turns notes into flashcards auto,Ideas
+Anonymous feedback for managers,Ideas
+Walking meeting scheduler,Ideas
+AI that summarizes your week,Ideas
+App that hides your phone in drawer,Ideas
+Gratitude jar but digital and shareable,Ideas
+Micro-habit builder with streaks,Ideas
+AI that plans your perfect day,Ideas
+App that deletes your bad tweets,Ideas
+Digital sabbath enforcer,Ideas
+Focus timer with real plants growing,Ideas
+AI life coach in your pocket,Ideas
+App that makes you call your mom,Ideas
+Silent retreat finder,Ideas
+Personal CRM for real friends,Ideas
+App that tracks who you owe favors,Ideas
+Digital detox challenges,Ideas
+AI that writes your journal for you,Ideas
+App that rates your meetings,Ideas
+Real-life achievement unlocked sounds,Ideas
+App that grows a forest when you focus,Ideas
+AI breakup message generator,Ideas
+App that reminds you you're mortal,Ideas
+Digital legacy planner,Ideas
+App that tracks your carbon footprint,Ideas
+AI funeral speech writer,Ideas
+App that makes you delete apps,Ideas
+Real-world easter egg finder,Ideas
+App that tracks books you pretend to read,Ideas
+AI that roasts your calendar,Ideas
+App that schedules serendipity,Ideas
+Digital time capsule,Ideas
+App that forces honest feedback,Ideas
+AI that predicts your burnout,Ideas
+App that tracks your lies,Ideas
+Real-life loot boxes,Ideas
+App that makes you go outside,Ideas
+AI that writes your resignation letter,Ideas
+App that tracks your existential crises,Ideas
+Digital shrine for lost gloves,Ideas
+App that reminds you to be weird,Ideas
+AI that judges your outfit,Ideas
+App that tracks your aura,Ideas
+Real-life speedrun timer,Ideas
+App that makes you touch grass,Ideas
+AI that writes your dating profile,Ideas
+App that tracks your microdoses,Ideas
+Digital confessional,Ideas
+App that schedules awkward conversations,Ideas
+AI that ghostwrites your texts,Ideas
+App that tracks your delusions,Ideas
+Real-life save points,Ideas
+App that makes you question reality,Ideas
+AI that rates your small talk,Ideas
+App that tracks your sins,Ideas
+Digital purgatory waiting room,Ideas
+App that schedules your midlife crisis,Ideas
+AI that writes your epitaph,Ideas
+App that tracks your descent into madness,Ideas
+Real-life respawn point,Ideas
+App that makes you delete social media,Ideas
+AI that predicts your regrets,Ideas
+App that tracks your wasted time,Ideas
+Digital immortality planner,Ideas
+App that reminds you nothing matters,Ideas
+AI that writes your suicide note (dark),Ideas
+App that tracks your enlightenment,Ideas
+Real-life achievement: touched grass,Ideas
+App that schedules your enlightenment,Ideas
+AI that judges your life choices,Ideas
+App that tracks your karma,Ideas
+Digital nirvana simulator,Ideas
+App that makes you live forever,Ideas
+AI that knows when you'll die,Ideas
+App that tracks your soul,Ideas
+Real-life game over screen,Ideas
+New app idea: mood-based playlist generator,Ideas
+Journaling app but with voice-to-text only,Ideas
+Smart shopping list that auto-sorts by store layout,Ideas
+AR app for trying furniture before buying,Ideas
+Habit tracker but gamified with real money stakes,Ideas
+Social network only for book quotes and thoughts,Ideas
+App that reminds you to stand up when you’re in flow,Ideas
+AI therapist but actually affordable,Ideas
+Decentralized ride-sharing on blockchain??,Ideas
+Minimalist weather app with haiku forecasts,Ideas
+App that scans receipts and tracks expenses auto,Ideas
+Voice journal that transcribes and tags emotions,Ideas
+Neighborhood app but actually useful not Nextdoor,Ideas
+Plant care app with AR watering reminders,Ideas
+Anonymous compliment sender for workplaces,Ideas
+Dream journal with AI interpretation,Ideas
+App that turns your todos into a RPG quest log,Ideas
+Minimalist budgeting app with cute animations,Ideas
+Social media but posts delete after 24h by default,Ideas
+Learn-to-draw app with daily 5-min exercises,Ideas
+App that turns your camera roll into a daily comic strip,Ideas
+AI that writes passive-aggressive emails for you,Ideas
+Todo list that screams when you procrastinate,Ideas
+Social network only for people who hate social networks,Ideas
+App that auto-replies “k” to all texts,Ideas
+Plant identification but it roasts your dead plants,Ideas
+AI therapist that charges by the tear,Ideas
+App that hides apps until you do 20 push-ups,Ideas
+Digital graveyard for old side projects,Ideas
+Anonymous confession booth for office Slack,Ideas
+App that tracks how often you say “per my last email”,Ideas
+AI that generates excuses for being late,Ideas
+Habit tracker but shames you publicly if you fail,Ideas
+App that makes your phone heavier the more you scroll,Ideas
+Digital will for your meme collection,Ideas
+AI that predicts which friend will ghost you next,Ideas
+App that turns your group chat into a reality show,Ideas
+Focus app that donates to politicians you hate if you get distracted,Ideas
+AI breakup text generator with custom cruelty levels,Ideas
+App that schedules your existential crises,Ideas
+Social media but only 1 post per year,Ideas
+AI that writes your performance review,Ideas
+App that tracks your aura color daily,Ideas
+Digital minimalism but aggressively,Ideas
+App that makes you solve captcha to open Instagram,Ideas
+AI that judges your Spotify Wrapped,Ideas
+Todo list with loot boxes,Ideas
+App that reminds you everyone dies,Ideas
+Anonymous compliment bot for coworkers,Ideas
+AI that roasts your calendar every Sunday,Ideas
+App that grows a real tree when you stay focused,Ideas
+Digital detox but it locks you out physically,Ideas
+App that translates corporate jargon to English,Ideas
+AI life coach that just tells you to touch grass,Ideas
+App that tracks your screen time and donates the $ value to charity,Ideas
+Social network for introverts (max 3 friends),Ideas
+AI that writes your out-of-office forever,Ideas
+App that turns your notes into NFT art,Ideas
+Focus timer but with cute animals judging you,Ideas
+App that deletes your ex’s photos automatically,Ideas
+AI that predicts your next bad decision,Ideas
+Digital shrine for hobbies you abandoned,Ideas
+App that makes you go to bed on time or calls your mom,Ideas
+Anonymous feedback but it’s just compliments,Ideas
+AI that generates meeting bingo cards,Ideas
+App that tracks how many times you check your phone,Ideas
+Digital time capsule that opens in 2050,Ideas
+AI that writes your dating profile honestly,Ideas
+App that rewards you for deleting other apps,Ideas
+Social media detox with withdrawal symptoms tracker,Ideas
+AI that schedules awkward conversations you’re avoiding,Ideas
+App that turns your procrastination into art,Ideas
+Digital legacy for your group chat memes,Ideas
+AI that knows when you’re about to rage-quit,Ideas
+App that tracks your caffeine vs productivity,Ideas
+Focus mode but it plays guilt-trip voicemails from mom,Ideas
+AI that writes your resignation letter in iambic pentameter,Ideas
+App that makes you run 1km to unlock TikTok,Ideas
+Digital confessional with AI priest,Ideas
+App that tracks your small talk quality,Ideas
+AI that predicts your next impulse purchase,Ideas
+App that gamifies being kind to yourself,Ideas
+Social network for people who read the terms of service,Ideas
+AI that judges your outfit before you leave,Ideas
+App that reminds you to drink water but aggressively,Ideas
+Digital graveyard for Twitter accounts,Ideas
+AI that generates fake productivity for your boss,Ideas
+App that locks your phone during dinner,Ideas
+Focus app that plants trees IRL,Ideas
+AI that writes your passive-aggressive Post-it notes,Ideas
+App that tracks your sarcasm levels,Ideas
+Digital detox camp but in app form,Ideas
+AI that schedules your breakdowns,Ideas
+App that turns your camera into a mirror when you open Instagram,Ideas
+Social network but posts delete after 10 seconds,Ideas
+AI that roasts your budget,Ideas
+App that makes you meditate or donates $5 to charity,Ideas
+Digital journal that leaks entries if you miss a day,Ideas
+AI that predicts which hobby you’ll quit next,Ideas
+App that tracks your existential dread,Ideas
+Focus timer with cute animals dying if you get distracted,Ideas
+AI that writes your therapy notes,Ideas
+App that reminds you you’re not special,Ideas
+Pay rent $1800 due today,Finance
+Transfer $300 to emergency fund,Finance
+Check why Amex charged me $47.82,Finance
+File taxes before April ugh,Finance
+Move $1000 to high-yield savings,Finance
+Pay car insurance 6 months,Finance
+Buy BTC when it hits 58k,Finance
+Cancel Disney+ subscription,Finance
+Check Robinhood portfolio,Finance
+Set up auto-invest $200/month,Finance
+Pay credit card minimum $156,Finance
+Transfer $500 to parents,Finance
+Check if stimulus check came,Finance
+Pay water bill $68.21,Finance
+Move money to vacation fund,Finance
+Pay phone bill $92.47,Finance
+Cancel Hulu finally,Finance
+Check credit score,Finance
+Pay mom back $400,Finance
+Invest $2000 in VTI,Finance
+Pay electricity $124.89,Finance
+Transfer to Roth IRA,Finance
+Check Venmo requests,Finance
+Pay internet bill,Finance
+Cancel Apple Music,Finance
+Check 401k contributions,Finance
+Pay property taxes,Finance
+Transfer to brokerage,Finance
+Check crypto portfolio,Finance
+Pay student loan,Finance
+Cancel gym membership,Finance
+Check savings interest,Finance
+Pay car payment,Finance
+Transfer to travel fund,Finance
+Check investment returns,Finance
+Pay health insurance,Finance
+Cancel Netflix (again),Finance
+Check HSA balance,Finance
+Pay mortgage,Finance
+Transfer to kids college fund,Finance
+Check dividend income,Finance
+Pay life insurance,Finance
+Cancel Adobe CC,Finance
+Check CD rates,Finance
+Pay rent early,Finance
+Transfer bonus to savings,Finance
+Check stock options,Finance
+Pay dental bill,Finance
+Cancel Spotify,Finance
+Check treasury yields,Finance
+Pay taxes owed,Finance
+Transfer to rainy day fund,Finance
+Check bond holdings,Finance
+Pay medical bills,Finance
+Cancel Paramount+,Finance
+Check municipal bonds,Finance
+Pay quarterly taxes,Finance
+Transfer to house fund,Finance
+Check REIT performance,Finance
+Pay vet bill,Finance
+Cancel YouTube Premium,Finance
+Check gold prices,Finance
+Pay estimated taxes,Finance
+Transfer to wedding fund,Finance
+Check silver prices,Finance
+Pay parking tickets,Finance
+Cancel Peacock,Finance
+Check commodity prices,Finance
+Pay state taxes,Finance
+Transfer to car fund,Finance
+Check oil prices,Finance
+Pay traffic ticket,Finance
+Cancel Discovery+,Finance
+Check currency exchange,Finance
+Pay federal taxes,Finance
+Transfer to baby fund,Finance
+Check inflation rate,Finance
+Pay speeding ticket,Finance
+Cancel HBO Max,Finance
+Check interest rates,Finance
+Pay back friend $80,Finance
+Transfer to charity,Finance
+Check market volatility,Finance
+Pay court fees,Finance
+Cancel Apple TV+,Finance
+Check recession indicators,Finance
+Pay credit card bill due on 18th,Finance
+Transfer $500 to savings account,Finance
+Check why Netflix charged me twice,Finance
+File taxes before deadline ugh,Finance
+Move $200 to emergency fund,Finance
+Pay rent it's the 1st already,Finance
+Buy Bitcoin when it dips under 60k?,Finance
+Cancel Adobe subscription finally,Finance
+Check investment portfolio performance,Finance
+Set up auto-invest $100/month in S&P500,Finance
+Pay phone bill $87.32,Finance
+Check if stimulus check arrived,Finance
+Move money to high-yield savings,Finance
+Pay car insurance 6-month premium,Finance
+Buy ETH on the dip??,Finance
+Set up automatic rent payment,Finance
+Refund request for that overpriced course,Finance
+Check credit score on Credit Karma,Finance
+Pay mom back the $300 I owe her,Finance
+Invest $1000 in index funds,Finance
+Pay electricity bill $112.45 due tomorrow,Finance
+Transfer $250 to vacation fund,Finance
+Check why Netflix charged me twice this month,Finance
+"Pay credit card in full $1,842.17",Finance
+Move $400 to high-yield savings,Finance
+"Pay rent $2,100 it’s the 1st",Finance
+Cancel that stupid FabFitFun box,Finance
+Check if tax refund deposited yet,Finance
+Pay car insurance premium $687,Finance
+Transfer $100 to mom,Finance
+Pay water bill $54.32,Finance
+Check crypto portfolio don’t look don’t look,Finance
+Pay phone bill $89.12,Finance
+Cancel Apple One subscription,Finance
+Pay off Amazon card $236,Finance
+Transfer $500 to brokerage,Finance
+Check Venmo balance people owe me,Finance
+Pay internet $79.99,Finance
+Cancel Calm app subscription,Finance
+Pay student loan minimum,Finance
+Transfer $150 to emergency fund,Finance
+Pay gas bill $42.18,Finance
+Check 401k balance finally,Finance
+Pay dentist bill $180,Finance
+Cancel YouTube Premium,Finance
+Pay vet bill $312 for cat,Finance
+Transfer $300 to travel savings,Finance
+Pay quarterly estimated taxes,Finance
+Check CD maturity date,Finance
+Pay parking ticket $65,Finance
+Cancel Peacock subscription,Finance
+Pay back friend $120 for dinner,Finance
+Transfer bonus to Roth IRA,Finance
+Pay medical bill $467,Finance
+Cancel HelloFresh boxes,Finance
+Pay property tax installment,Finance
+Transfer $200 to house down payment,Finance
+Pay life insurance premium,Finance
+Cancel Audible membership,Finance
+Pay chiropractor $90,Finance
+Transfer $100 to niece’s college fund,Finance
+Pay traffic ticket online,Finance
+Cancel Stitch Fix,Finance
+Pay HSA contribution catch-up,Finance
+Transfer $500 to parents for help,Finance
+Pay court fine,Finance
+Cancel MasterClass,Finance
+Pay orthodontist bill,Finance
+"Transfer $1,000 to index funds",Finance
+Pay state taxes owed,Finance
+Cancel Peloton app,Finance
+Pay therapy copay $40,Finance
+Transfer $250 to wedding fund,Finance
+Pay speeding ticket $180,Finance
+Cancel LinkedIn Premium,Finance
+Pay eye exam bill,Finance
+Transfer $150 to Christmas fund,Finance
+Pay toll violations,Finance
+Cancel Dropbox subscription,Finance
+Pay massage therapist,Finance
+Transfer $300 to car maintenance fund,Finance
+Pay federal taxes balance,Finance
+Cancel Grammarly premium,Finance
+Pay dermatologist bill,Finance
+Transfer $100 to charity donation,Finance
+Pay storage unit rent,Finance
+Cancel Skillshare,Finance
+Pay physical therapy $120,Finance
+Transfer $400 to stock pile,Finance
+Pay HOA fees,Finance
+Cancel Notion paid plan,Finance
+Pay vet emergency bill ugh,Finance
+Transfer $200 to baby fund,Finance
+Pay parking garage monthly,Finance
+Cancel Superhuman email,Finance
+Pay acupuncture $85,Finance
+Transfer $500 to crypto cold wallet,Finance
+Pay late fee on credit card,Finance
+Cancel Blue Apron,Finance
+Pay dentist crown bill,Finance
+Transfer $300 to retirement,Finance
+Pay toll by plate bill,Finance
+Cancel Headspace,Finance
+Pay massage membership,Finance
+Transfer $250 to parents anniversary gift,Finance
+Pay EZ pass replenishment,Finance
+Cancel Adobe Creative Cloud,Finance
+Pay final notice water bill,Finance
+Transfer $100 to nephew birthday,Finance
+Pay overdue library fines,Finance
+Cancel all subscriptions audit,Finance
+Pay chiropractor package,Finance
+"Transfer $1,500 to high yield",Finance
+Pay medical deductible,Finance
+Cancel everything I forgot about,Finance
+Pay final tax payment,Finance
+Transfer yearly bonus to investments,Finance
+Pay accountant fee,Finance
+Cancel newspaper subscription,Finance
