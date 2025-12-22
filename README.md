@@ -130,19 +130,19 @@ The app includes an **AI-powered category prediction system** that automatically
 
 ### Home Screen
 
-![image](./img/home_screen_light.png) ![image](./img/home_screen_dark.png)
+<div> <img src="./img/home_screen_light.png" width="40%" hight="90%" /> <img src="./img/home_screen_dark.png" width="40%" hight="90%" /> </div>
 
 ### Add Note Screen (with ML Auto Category)
 
-![image](./img/add_note_screen_light.png) ![image](./img/add_note_screen_dark.png)
+<div> <img src="./img/add_note_screen_light.png" width="40%" hight="90%" /> <img src="./img/add_note_screen_dark.png" width="40%" hight="90%" /> </div>
 
 ### Update Note Screen (with ML Auto Category)
 
-![image](./img/update_note_screen_light.png) ![image](./img/update_note_screen_dark.png)
+<div> <img src="./img/update_note_screen_light.png" width="40%"  hight="90%" /> <img src="./img/update_note_screen_dark.png" width="40%" hight="90%" /> </div>
 
 ### Note Detail Screen
 
-![image](./img/note_detail_screen_light.png) ![image](./img/note_detail_screen_dark.png)
+<div> <img src="./img/note_detail_screen_light.png" width="40%" hight="90%" /> <img src="./img/note_detail_screen_dark.png" width="40%" hight="90%" /> </div>
 
 ---
 
