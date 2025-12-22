@@ -130,19 +130,27 @@ The app includes an **AI-powered category prediction system** that automatically
 
 ### Home Screen
 
-<div> <img src="./img/home_screen_light.png" width="40%" hight="90%" /> <img src="./img/home_screen_dark.png" width="40%" hight="90%" /> </div>
+| Light Mode | Dark Mode |
+|-----------|-----------|
+| <img src="./img/home_screen_light.png" width="300px"> | <img src="./img/home_screen_dark.png" width="300px"> |
 
 ### Add Note Screen (with ML Auto Category)
 
-<div> <img src="./img/add_note_screen_light.png" width="40%" hight="90%" /> <img src="./img/add_note_screen_dark.png" width="40%" hight="90%" /> </div>
+| Light Mode | Dark Mode |
+|-----------|-----------|
+| <img src="./img/add_note_screen_light.png" width="300px"> | <img src="./img/add_note_screen_dark.png" width="300px"> |
 
 ### Update Note Screen (with ML Auto Category)
 
-<div> <img src="./img/update_note_screen_light.png" width="40%"  hight="90%" /> <img src="./img/update_note_screen_dark.png" width="40%" hight="90%" /> </div>
+| Light Mode | Dark Mode |
+|-----------|-----------|
+| <img src="./img/update_note_screen_light.png" width="300px"> | <img src="./img/update_note_screen_dark.png" width="300px"> |
 
 ### Note Detail Screen
 
-<div> <img src="./img/note_detail_screen_light.png" width="40%" hight="90%" /> <img src="./img/note_detail_screen_dark.png" width="40%" hight="90%" /> </div>
+| Light Mode | Dark Mode |
+|-----------|-----------|
+| <img src="./img/note_detail_screen_light.png" width="300px"> | <img src="./img/note_detail_screen_dark.png" width="300px"> |
 
 ---
 
