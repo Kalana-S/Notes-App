@@ -98,8 +98,8 @@ The app includes an **AI-powered category prediction system** that automatically
 
 1. **Clone this repository:**
    ```bash
-   git clone https://github.com/Kalana-S/Notes-App.git
-   cd Notes-App
+   git clone https://github.com/Kalana-S/Smart-Notes-App.git
+   cd Smart-Notes-App
 
 2. **Get all dependencies:**
    ```bash
